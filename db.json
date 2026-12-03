@@ -1,0 +1,280 @@
+{
+  "users": [
+    {
+      "identifier": "2026MT7042",
+      "password": "password123",
+      "name": "Pooja",
+      "role": "STUDENT",
+      "department": "Mechatronics (2nd Year)",
+      "collegeName": "Hindusthan College of Eng & Tech",
+      "parentPhone": "9876543210",
+      "phone": "+91 9876543210",
+      "relatedRegNo": null
+    },
+    {
+      "identifier": "720725109077",
+      "password": "password123",
+      "name": "Arun Kumar",
+      "role": "STUDENT",
+      "department": "Computer Science & Engineering",
+      "collegeName": "Hindusthan College of Eng & Tech",
+      "parentPhone": "7904458341",
+      "phone": "+91 7904458341",
+      "relatedRegNo": null
+    },
+    {
+      "identifier": "9876543210",
+      "password": "password123",
+      "name": "Suresh (Pooja's Parent)",
+      "role": "PARENT",
+      "department": null,
+      "collegeName": "Hindusthan College of Eng & Tech",
+      "relatedRegNo": "2026MT7042"
+    },
+    {
+      "identifier": "ADV2026",
+      "password": "password123",
+      "name": "Prof. K. Sundaram (Class Advisor)",
+      "role": "ADVISOR",
+      "department": "Mechatronics",
+      "collegeName": "Hindusthan College of Eng & Tech",
+      "relatedRegNo": null
+    },
+    {
+      "identifier": "HOD2026",
+      "password": "password123",
+      "name": "Dr. V. Ramanathan (HOD)",
+      "role": "HOD",
+      "department": "Mechatronics",
+      "collegeName": "Hindusthan College of Eng & Tech",
+      "relatedRegNo": null
+    },
+    {
+      "identifier": "WRD2026",
+      "password": "password123",
+      "name": "Mrs. R. Karunakaran (Hostel Warden)",
+      "role": "WARDEN",
+      "department": "Hostel Administration",
+      "collegeName": "Hindusthan College of Eng & Tech",
+      "relatedRegNo": null
+    },
+    {
+      "identifier": "7904458341",
+      "password": "password123",
+      "name": "Arun Kumar's Parent",
+      "role": "PARENT",
+      "department": null,
+      "collegeName": "Hindusthan College of Eng & Tech",
+      "relatedRegNo": "720725109077"
+    },
+    {
+      "identifier": "720724109077",
+      "password": "password123",
+      "name": "720724109077",
+      "role": "STUDENT",
+      "department": "Computer Science & Engineering",
+      "collegeName": "Hindusthan College of Eng & Tech",
+      "relatedRegNo": null
+    }
+  ],
+  "students": {
+    "2026MT7042": {
+      "name": "Pooja",
+      "regNo": "2026MT7042",
+      "department": "Mechatronics",
+      "yearOfStudy": "2nd Year",
+      "collegeName": "Hindusthan College of Eng & Tech",
+      "phone": "+91 9876543210",
+      "parentPhone": "9876543210",
+      "advisorId": "ADV2026",
+      "wardenId": "WRD2026",
+      "roomNo": "Room B-204",
+      "hostelBlock": "Ladies Hostel Block"
+    },
+    "720725109077": {
+      "name": "Arun Kumar",
+      "regNo": "720725109077",
+      "department": "Computer Science & Engineering",
+      "yearOfStudy": "2nd Year",
+      "collegeName": "Hindusthan College of Eng & Tech",
+      "phone": "+91 7904458341",
+      "parentPhone": "7904458341",
+      "advisorId": "ADV2026",
+      "wardenId": "WRD2026",
+      "roomNo": "Room A-102",
+      "hostelBlock": "Men's Hostel Block"
+    },
+    "720724109077": {
+      "name": "720724109077",
+      "regNo": "720724109077",
+      "department": "Computer Science & Engineering",
+      "yearOfStudy": "2nd Year",
+      "collegeName": "Hindusthan College of Eng & Tech",
+      "phone": "720724109077",
+      "parentPhone": "",
+      "advisorId": "ADV2026",
+      "wardenId": "WRD2026"
+    }
+  },
+  "outpasses": [
+    {
+      "id": "OP-4561",
+      "name": "Arun Kumar",
+      "regNo": "720725109077",
+      "department": "Computer Science & Engineering",
+      "yearOfStudy": "2nd Year",
+      "collegeName": "Hindusthan College of Eng & Tech",
+      "type": "Local Outpass",
+      "reason": "MALUMICHAMPATTI\n",
+      "departureDate": "2026-10-16T09:00",
+      "returnDate": "2026-10-18T18:00",
+      "parentPhone": "7904458341",
+      "advisorId": "ADV2026",
+      "wardenId": "WRD2026",
+      "status": "checked_in",
+      "otp": "4129",
+      "createdAt": "2026-10-15T01:10:31.909Z",
+      "confirmedDepartureTime": "6:00 PM",
+      "checkoutTime": "2026-10-15T01:12:23.487Z",
+      "checkinTime": "2026-10-15T01:12:41.795Z"
+    },
+    {
+      "id": "OP-5063",
+      "name": "Arun Kumar",
+      "regNo": "720725109077",
+      "department": "Computer Science & Engineering",
+      "yearOfStudy": "2nd Year",
+      "collegeName": "Hindusthan College of Eng & Tech",
+      "type": "Local Outpass",
+      "reason": "Gandhipuram Market & Study Material",
+      "departureDate": "2026-10-16T09:00",
+      "returnDate": "2026-10-18T18:00",
+      "parentPhone": "7904458341",
+      "advisorId": "ADV2026",
+      "wardenId": "WRD2026",
+      "status": "checked_in",
+      "otp": "4976",
+      "createdAt": "2026-10-14T20:32:29.045Z",
+      "confirmedDepartureTime": "6:00 PM",
+      "checkoutTime": "2026-10-15T00:47:41.804Z",
+      "checkinTime": "2026-10-15T01:09:35.906Z"
+    },
+    {
+      "id": "OP-9005",
+      "name": "Arun Kumar",
+      "regNo": "720725109077",
+      "department": "Computer Science & Engineering",
+      "yearOfStudy": "2nd Year",
+      "collegeName": "Hindusthan College of Eng & Tech",
+      "type": "Local Outpass",
+      "reason": "Family Function at Native",
+      "departureDate": "2026-10-16T09:00",
+      "returnDate": "2026-10-18T18:00",
+      "parentPhone": "7904458341",
+      "advisorId": "ADV2026",
+      "wardenId": "WRD2026",
+      "status": "checked_in",
+      "otp": "1883",
+      "createdAt": "2026-10-14T20:11:39.094Z",
+      "confirmedDepartureTime": "6:00 PM",
+      "checkoutTime": "2026-10-14T20:13:30.542Z",
+      "checkinTime": "2026-10-15T00:48:51.292Z"
+    },
+    {
+      "id": "OP-4809",
+      "name": "Pooja",
+      "regNo": "2026MT7042",
+      "department": "Mechatronics",
+      "yearOfStudy": "2nd Year",
+      "collegeName": "Hindusthan College of Eng & Tech",
+      "type": "Local Outpass",
+      "reason": "Buy electronics project components at Town Hall market",
+      "departureDate": "2026-10-15T09:00:00.000Z",
+      "returnDate": "2026-10-15T18:00:00.000Z",
+      "parentPhone": "9876543210",
+      "advisorId": "ADV2026",
+      "wardenId": "WRD2026",
+      "confirmedDepartureTime": "9:30 AM",
+      "status": "checked_in",
+      "otp": "8899",
+      "createdAt": "2026-10-14T19:39:46.576Z",
+      "checkoutTime": "2026-10-15T00:59:53.258Z",
+      "checkinTime": "2026-10-15T00:59:56.340Z"
+    }
+  ],
+  "gateLogs": [
+    {
+      "id": 8,
+      "outpassId": "OP-4561",
+      "studentName": "Arun Kumar",
+      "regNo": "720725109077",
+      "scanType": "ENTRY",
+      "logMessage": "Arun Kumar (OP-4561) CHECKED IN at Main Campus Gate",
+      "loggedAt": "2026-10-15T01:12:41.795Z"
+    },
+    {
+      "id": 7,
+      "outpassId": "OP-4561",
+      "studentName": "Arun Kumar",
+      "regNo": "720725109077",
+      "scanType": "EXIT",
+      "logMessage": "Arun Kumar (OP-4561) CHECKED OUT at Main Campus Gate",
+      "loggedAt": "2026-10-15T01:12:23.487Z"
+    },
+    {
+      "id": 6,
+      "outpassId": "OP-5063",
+      "studentName": "Arun Kumar",
+      "regNo": "720725109077",
+      "scanType": "ENTRY",
+      "logMessage": "Arun Kumar (OP-5063) CHECKED IN at Main Campus Gate",
+      "loggedAt": "2026-10-15T01:09:35.906Z"
+    },
+    {
+      "id": 5,
+      "outpassId": "OP-4809",
+      "studentName": "Pooja",
+      "regNo": "2026MT7042",
+      "scanType": "ENTRY",
+      "logMessage": "Pooja (OP-4809) CHECKED IN at Main Campus Gate",
+      "loggedAt": "2026-10-15T00:59:56.340Z"
+    },
+    {
+      "id": 4,
+      "outpassId": "OP-4809",
+      "studentName": "Pooja",
+      "regNo": "2026MT7042",
+      "scanType": "EXIT",
+      "logMessage": "Pooja (OP-4809) CHECKED OUT at Main Campus Gate",
+      "loggedAt": "2026-10-15T00:59:53.258Z"
+    },
+    {
+      "id": 3,
+      "outpassId": "OP-9005",
+      "studentName": "Arun Kumar",
+      "regNo": "720725109077",
+      "scanType": "ENTRY",
+      "logMessage": "Arun Kumar (OP-9005) CHECKED IN at Main Campus Gate",
+      "loggedAt": "2026-10-15T00:48:51.292Z"
+    },
+    {
+      "id": 2,
+      "outpassId": "OP-5063",
+      "studentName": "Arun Kumar",
+      "regNo": "720725109077",
+      "scanType": "EXIT",
+      "logMessage": "Arun Kumar (OP-5063) CHECKED OUT at Main Campus Gate",
+      "loggedAt": "2026-10-15T00:47:41.804Z"
+    },
+    {
+      "id": 1,
+      "outpassId": "OP-9005",
+      "studentName": "Arun Kumar",
+      "regNo": "720725109077",
+      "scanType": "EXIT",
+      "scanMethod": "WARDEN_CAMERA_SCAN",
+      "message": "Warden camera verified: Arun Kumar (OP-9005) CHECKED OUT through Gate",
+      "loggedAt": "2026-10-14T20:13:30.542Z"
+    }
+  ]
+}
